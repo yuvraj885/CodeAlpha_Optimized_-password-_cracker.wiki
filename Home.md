@@ -1,0 +1,16 @@
+
+![Screenshot (97)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/312cd471-03a7-45cc-90e9-86d29a703d6d)
+![Screenshot (98)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/e2170a4f-43be-41a5-b03d-eff0547a5b25)
+![Screenshot (99)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/8e07e3b1-74e4-42ed-8ef3-18128116c0c3)
+![Screenshot (100)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/4e34e15d-af67-447a-89e5-c02fc7a9c892)
+![Screenshot (101)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/f25de6ff-371f-4a5c-a736-7f8d91a04274)
+![Screenshot (102)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/9b6e33cc-00e4-459f-a91c-32431827510c)
+![Screenshot (103)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/38047d79-7ac1-433a-ab98-ed5769e1b6ec)
+![Screenshot (104)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/a2673b9d-6bf6-4aa3-889f-c6e3035e80e0)
+![Screenshot (105)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/54047753-b6b2-41e9-8c1a-c8673410073f)
+![Screenshot (106)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/6ce18637-5f9b-4164-9ca6-d06db94f91aa)
+![Screenshot (107)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/15f47ae3-7a30-4dcc-83f3-16151cfb0e5b)
+![Screenshot (108)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/e9f62de8-e5aa-48ef-a7db-6ea980f29b70)
+![Screenshot (109)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/b33e6544-a22c-4052-bbdf-c62810973c2c)
+![Screenshot (110)](https://github.com/yuvraj885/CodeAlpha_Optimized_-password-_cracker/assets/68633986/9e3da5de-a117-470b-88d8-28b2ee8ff793)
+Welcome to the CodeAlpha_Optimized_-password-_cracker wiki!
